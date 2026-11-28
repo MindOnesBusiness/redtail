@@ -109,6 +109,18 @@ section{padding:4.5rem 0}
 }
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 
+.new-chip{display:inline-flex;align-items:center;gap:.5rem;margin:-.2rem 0 1rem;padding:.35rem .85rem .35rem .35rem;border:1px solid var(--neon);border-radius:999px;color:var(--ivory);text-decoration:none;font-size:.9rem;font-weight:600;background:rgba(46,230,214,.08)}
+.new-chip span{background:var(--neon);color:#0d1016;border-radius:999px;padding:.1rem .55rem;font-size:.72rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
+.new-chip:hover{color:#fff;background:rgba(46,230,214,.16)}
+.tool{position:relative;display:grid;grid-template-columns:200px 1fr;gap:2rem;align-items:center;max-width:860px;margin:2rem auto 0;background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:2rem;overflow:hidden}
+.tool::before{content:"";position:absolute;inset:0 0 auto 0;height:3px;background:linear-gradient(90deg,var(--fox),var(--btc),var(--neon))}
+.tool img{width:200px;height:200px;border-radius:36px;filter:drop-shadow(0 0 26px rgba(232,86,42,.4))}
+.tool .tag{font-family:var(--display);font-size:.72rem;letter-spacing:.2em;color:var(--neon);text-transform:uppercase}
+.tool h3{font-family:var(--display);text-transform:uppercase;letter-spacing:.04em;font-size:1.8rem;margin:.3rem 0 .2rem}
+.tool .motto{color:var(--btc);font-weight:800;margin-bottom:.8rem}
+.price-line strong{font-family:var(--display);font-size:1.5rem;color:var(--ivory)}
+@media (max-width:700px){.tool{grid-template-columns:1fr;text-align:center;padding:1.6rem}.tool img{width:140px;height:140px;margin-inline:auto}}
+
 /* Redtail skin for the shared MOB header + footer */
 .redtail .mob-header{background:rgba(13,16,22,.94);border-bottom-color:rgba(232,86,42,.45)}
 .redtail .mob-link[aria-current="page"],.redtail .mob-link:hover{color:var(--fox2)}
@@ -192,6 +204,7 @@ section{padding:4.5rem 0}
       <div class="container hero-grid">
         <div>
           <p class="kicker">Redtail &middot; Law + Blockchain</p>
+          <a class="new-chip" href="/sortV-Product-Page/sortv/"><span>New</span> Meet sortV, our first app &rarr;</a>
           <h1 id="hero-title"><span class="l1">Know the law.</span><span class="l2">Own your keys.</span></h1>
           <p class="lead">A fox is quick, smart, and hard to trap. Redtail teaches you to be the same. Learn your rights, how court works, and how to hold your own Bitcoin. All in plain words.</p>
           <div class="actions">
@@ -236,6 +249,24 @@ section{padding:4.5rem 0}
             <p class="fine">For learning only. Not financial advice.</p>
           </article>
         </div>
+      </div>
+    </section>
+
+    <section id="tools" aria-labelledby="tools-title">
+      <div class="container">
+        <p class="kicker center">Redtail tools</p>
+        <h2 class="center" id="tools-title">Fox-made tools for your computer</h2>
+        <article class="tool">
+          <img src="/sortV-Product-Page/sortv/sortV-icon-256.png" alt="sortV app icon" width="256" height="256" loading="lazy">
+          <div>
+            <span class="tag">New &middot; For Windows 10 and 11</span>
+            <h3>sortV</h3>
+            <p class="motto">Your Downloads folder, sorted in one click.</p>
+            <p>sortV puts every file in its place: Docs, Pictures, Media, Apps, and Zips. Nothing is ever deleted, and Undo puts it all back.</p>
+            <p class="price-line"><strong>$5</strong> one time. Yours to keep.</p>
+            <a class="btn btn-fox" href="/sortV-Product-Page/sortv/">See sortV</a>
+          </div>
+        </article>
       </div>
     </section>
 
