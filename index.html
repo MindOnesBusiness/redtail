@@ -114,13 +114,14 @@ section{padding:4.5rem 0}
 .new-chip:hover{color:#fff;background:rgba(46,230,214,.16)}
 .tool{position:relative;display:grid;grid-template-columns:200px 1fr;gap:2rem;align-items:center;max-width:860px;margin:2rem auto 0;background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:2rem;overflow:hidden}
 .tool::before{content:"";position:absolute;inset:0 0 auto 0;height:3px;background:linear-gradient(90deg,var(--fox),var(--btc),var(--neon))}
-.tool img{width:200px;height:200px;border-radius:36px;filter:drop-shadow(0 0 26px rgba(232,86,42,.4))}
+.tool img{width:200px;height:200px;object-fit:cover;border-radius:36px;filter:drop-shadow(0 0 26px rgba(232,86,42,.4))}
 .tool .tag{font-family:var(--display);font-size:.72rem;letter-spacing:.2em;color:var(--neon);text-transform:uppercase}
 .tool h3{font-family:var(--display);text-transform:uppercase;letter-spacing:.04em;font-size:1.8rem;margin:.3rem 0 .2rem}
 .tool .motto{color:var(--btc);font-weight:800;margin-bottom:.8rem}
 .price-line strong{font-family:var(--display);font-size:1.5rem;color:var(--ivory)}
 @media (max-width:700px){.tool{grid-template-columns:1fr;text-align:center;padding:1.6rem}.tool img{width:140px;height:140px;margin-inline:auto}}
 
+.tool + .tool{margin-top:24px}
 .guide-card{max-width:860px;margin:24px auto 0;background:#161B24;border:1px solid var(--neon);border-radius:16px;padding:22px}
 .guide-card .tag{font-family:var(--display);font-size:.72rem;letter-spacing:.2em;color:var(--neon);text-transform:uppercase}
 .guide-card h3{margin:.3rem 0 6px;color:#F2F4F7}
@@ -240,6 +241,7 @@ section{padding:4.5rem 0}
               <li>Trusts and setting up a business the right way</li>
               <li>Keeping good records and building your case file</li>
             </ul>
+            <p class="fine"><a href="/court-craft/">Take the Court Craft course &rarr;</a></p>
             <p class="fine">We teach. We are not lawyers, and this is not legal advice.</p>
           </article>
           <article class="pillar">
@@ -262,7 +264,18 @@ section{padding:4.5rem 0}
     <section id="tools" aria-labelledby="tools-title">
       <div class="container">
         <p class="kicker center">Redtail tools</p>
-        <h2 class="center" id="tools-title">Fox-made tools and guides</h2>
+        <h2 class="center" id="tools-title">Fox-made courses, tools and guides</h2>
+        <article class="tool course">
+          <img src="/court-craft/court-craft-thumb.jpg" alt="Redtail Court Craft cover: a low-poly cyber fox with a glowing green visor" width="600" height="600" loading="lazy">
+          <div>
+            <span class="tag">Law course &middot; 10 lessons + Case File tool</span>
+            <h3>Redtail Court Craft</h3>
+            <p class="motto">Court isn&rsquo;t magic. It&rsquo;s a system.</p>
+            <p>Learn how a lawsuit really works, step by step, from the first paper filed to the final ruling. In plain words.</p>
+            <p class="price-line"><strong>$97</strong> one time. Lifetime access.</p>
+            <a class="btn btn-fox" href="/court-craft/">See the course</a>
+          </div>
+        </article>
         <article class="tool">
           <img src="/sortv/sortV-icon-256.png" alt="sortV app icon" width="256" height="256" loading="lazy">
           <div>
