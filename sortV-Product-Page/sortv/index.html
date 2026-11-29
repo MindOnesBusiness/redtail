@@ -3,126 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>sortV - Sort your Downloads in one click | Redtail</title>
-<meta name="description" content="sortV sorts your messy Downloads folder in one click. Nothing is ever deleted, and Undo puts it all back. For Windows.">
-<meta property="og:title" content="sortV - Sort your Downloads in one click">
-<meta property="og:description" content="One click. Every file gets a bin. Nothing deleted.">
-<meta property="og:image" content="sortV-icon-256.png">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600&display=swap">
-<style>
-  * { box-sizing: border-box; }
-  body { margin: 0; background: #0D1016; color: #F2F4F7; font-family: Inter, system-ui, sans-serif; line-height: 1.6; }
-  .wrap { max-width: 960px; margin: 0 auto; padding: 0 20px; }
-  header { padding: 20px 0; display: flex; align-items: center; justify-content: space-between; }
-  .logo { display: flex; align-items: center; gap: 10px; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 24px; color: #F2F4F7; text-decoration: none; }
-  .logo span { color: #FF5A1F; }
-  .by { color: #8A93A6; font-size: 14px; }
-  .hero { padding: 56px 0 40px; display: flex; flex-wrap: wrap; gap: 40px; align-items: center; }
-  .hero-text { flex: 999 1 420px; }
-  .hero-icon { flex: 1 1 200px; display: flex; justify-content: center; }
-  .icon-box { width: 200px; height: 200px; border-radius: 44px; background: #0D1016; box-shadow: 0 0 0 1px #2A3140, 0 0 60px rgba(46,230,214,0.18); display: flex; align-items: center; justify-content: center; }
-  h1 { font-family: 'Space Grotesk', sans-serif; font-size: clamp(36px, 6vw, 56px); line-height: 1.1; margin: 0 0 16px; letter-spacing: -1px; }
-  .lead { font-size: 19px; color: #C9CFDA; margin: 0 0 28px; }
-  .cta { display: inline-block; background: #FF5A1F; color: #0D1016; font-weight: 700; font-size: 19px; padding: 16px 32px; border-radius: 14px; text-decoration: none; box-shadow: 0 0 32px rgba(255,90,31,0.3); }
-  .cta:hover { background: #ff7440; }
-  .fine { color: #8A93A6; font-size: 14px; margin-top: 12px; }
-  section { padding: 40px 0; }
-  h2 { font-family: 'Space Grotesk', sans-serif; font-size: 30px; margin: 0 0 20px; }
-  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; }
-  .card { background: #161B24; border: 1px solid #2A3140; border-radius: 16px; padding: 22px; }
-  .card h3 { margin: 0 0 6px; font-size: 18px; }
-  .card p { margin: 0; color: #C9CFDA; font-size: 15px; }
-  .five { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 12px; }
-  .bin { background: #161B24; border: 1px solid #2A3140; border-radius: 12px; padding: 14px 16px; }
-  .bin b { font-family: 'Space Grotesk', sans-serif; color: #FF5A1F; }
-  .bin span { display: block; color: #8A93A6; font-size: 14px; }
-  .bin.review b { color: #2EE6D6; }
-  ol.steps { padding-left: 22px; margin: 0; }
-  ol.steps li { margin-bottom: 10px; }
-  .buy { text-align: center; background: #161B24; border: 1px solid #2A3140; border-radius: 20px; padding: 40px 20px; }
-  .price { font-family: 'Space Grotesk', sans-serif; font-size: 44px; font-weight: 700; margin: 0 0 4px; }
-  details { background: #161B24; border: 1px solid #2A3140; border-radius: 12px; padding: 14px 18px; margin-bottom: 10px; }
-  summary { cursor: pointer; font-weight: 600; }
-  details p { color: #C9CFDA; margin: 10px 0 0; }
-  a { color: #2EE6D6; }
-  footer { padding: 32px 0 48px; color: #8A93A6; font-size: 13px; border-top: 1px solid #222936; margin-top: 24px; }
-</style>
+<title>sortV has moved | Redtail</title>
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://redtail.mindonesbusiness.com/sortv/">
+<meta http-equiv="refresh" content="0; url=/sortv/">
+<script>location.replace('/sortv/' + location.hash);</script>
+<style>body{margin:0;background:#0D1016;color:#F2F4F7;font-family:system-ui,sans-serif;display:grid;place-items:center;min-height:100vh;text-align:center;padding:20px}a{color:#2EE6D6}</style>
 </head>
 <body>
-<div class="wrap">
-  <header>
-    <a class="logo" href="./">
-      <svg width="32" height="32" viewBox="0 0 64 64" aria-hidden="true"><polygon points="6,16 12,2 24,16" fill="#FF5A1F"/><polygon points="58,16 52,2 40,16" fill="#FF5A1F"/><polygon points="6,16 58,16 32,60" fill="#FF5A1F"/><polygon points="19,23 45,23 32,47" fill="#0D1016"/><polygon points="22,27 28,27 27,31" fill="#2EE6D6"/><polygon points="42,27 36,27 37,31" fill="#2EE6D6"/></svg>
-      sort<span>V</span>
-    </a>
-    <a class="by" href="https://redtail.mindonesbusiness.com">by Redtail</a>
-  </header>
-
-  <div class="hero">
-    <div class="hero-text">
-      <h1>Your Downloads folder, sorted in one click.</h1>
-      <p class="lead">sortV puts every file and folder in its place. Nothing is ever deleted, and Undo puts it all back.</p>
-      <a class="cta" href="https://buy.stripe.com/7sYbJ1c9daEe4yK0Ed3840a">Get sortV for $5</a>
-      <p class="fine">For Windows 10 and 11. One-time payment. Instant download.</p>
-    </div>
-    <div class="hero-icon">
-      <div class="icon-box">
-        <svg width="140" height="140" viewBox="0 0 64 64" role="img" aria-label="sortV fox icon"><polygon points="6,16 12,2 24,16" fill="#FF5A1F"/><polygon points="58,16 52,2 40,16" fill="#FF5A1F"/><polygon points="6,16 58,16 32,60" fill="#FF5A1F"/><polygon points="19,23 45,23 32,47" fill="#0D1016"/><polygon points="22,27 28,27 27,31" fill="#2EE6D6"/><polygon points="42,27 36,27 37,31" fill="#2EE6D6"/></svg>
-      </div>
-    </div>
-  </div>
-
-  <section>
-    <h2>Why people love it</h2>
-    <div class="grid">
-      <div class="card"><h3>One big button</h3><p>Press "Sort my Downloads." That's it. A preview shows you the plan first.</p></div>
-      <div class="card"><h3>Nothing deleted</h3><p>sortV only moves things. Every move is written down, so Undo puts it all back.</p></div>
-      <div class="card"><h3>Folders too</h3><p>Folders move in one piece, so nothing inside them breaks. Empty folders get cleaned up.</p></div>
-      <div class="card"><h3>Finds duplicates</h3><p>Exact copies and old files go to a Review drawer, so you can clear them out fast.</p></div>
-    </div>
-  </section>
-
-  <section>
-    <h2>The sortV Five</h2>
-    <div class="five">
-      <div class="bin"><b>I Docs</b><span>PDFs, Word, spreadsheets</span></div>
-      <div class="bin"><b>II Pictures</b><span>Photos, screenshots</span></div>
-      <div class="bin"><b>III Media</b><span>Video and music</span></div>
-      <div class="bin"><b>IV Apps</b><span>Installers and programs</span></div>
-      <div class="bin"><b>V Zips</b><span>Compressed files</span></div>
-      <div class="bin review"><b>_Review</b><span>Old, duplicates, unsure</span></div>
-    </div>
-  </section>
-
-  <section>
-    <h2>Works on any folder</h2>
-    <ol class="steps">
-      <li>Double-click the sortV fox on your desktop.</li>
-      <li>Press <b>Sort my Downloads</b>, or pick any folder you want to clean up.</li>
-      <li>Check the preview and press <b>Yes</b>. Done in seconds.</li>
-    </ol>
-    <p class="fine">You can also right-click any folder and choose "Sort with sortV."</p>
-  </section>
-
-  <section>
-    <div class="buy">
-      <p class="price">$5</p>
-      <p style="margin: 0 0 20px; color: #C9CFDA">One-time payment. Yours to keep.</p>
-      <a class="cta" href="https://buy.stripe.com/7sYbJ1c9daEe4yK0Ed3840a">Get sortV now</a>
-      <p class="fine">You'll get your download right after checkout.</p>
-    </div>
-  </section>
-
-  <section>
-    <h2>Questions</h2>
-    <details><summary>Does it work on Mac or phones?</summary><p>Not yet. sortV is for Windows 10 and 11.</p></details>
-    <details><summary>Will it delete my files?</summary><p>Never. It only moves files into a Sorted folder and keeps a receipt of every move. Undo puts everything back.</p></details>
-    <details><summary>Windows showed a blue warning box. Is that okay?</summary><p>Yes. Windows shows that for new apps. Click "More info," then "Run anyway."</p></details>
-    <details><summary>What if I need help?</summary><p>Email <a href="mailto:admin@mindonesbusiness.com">admin@mindonesbusiness.com</a>.</p></details>
-  </section>
-
-  <footer>&copy; 2026 Parallel Construction LLC. All rights reserved. sortV is a Redtail tool.</footer>
-</div>
+<p>sortV has a new home. <a href="/sortv/">Go to the sortV page</a>.</p>
 </body>
 </html>

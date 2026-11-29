@@ -121,6 +121,13 @@ section{padding:4.5rem 0}
 .price-line strong{font-family:var(--display);font-size:1.5rem;color:var(--ivory)}
 @media (max-width:700px){.tool{grid-template-columns:1fr;text-align:center;padding:1.6rem}.tool img{width:140px;height:140px;margin-inline:auto}}
 
+.guide-card{max-width:860px;margin:24px auto 0;background:#161B24;border:1px solid var(--neon);border-radius:16px;padding:22px}
+.guide-card .tag{font-family:var(--display);font-size:.72rem;letter-spacing:.2em;color:var(--neon);text-transform:uppercase}
+.guide-card h3{margin:.3rem 0 6px;color:#F2F4F7}
+.guide-card p{margin:0 0 14px;color:#C9CFDA}
+.guide-card a{display:inline-flex;align-items:center;min-height:44px;color:var(--neon);font-weight:700;text-decoration:none}
+.guide-card a:hover{text-decoration:underline;text-underline-offset:4px}
+
 /* Redtail skin for the shared MOB header + footer */
 .redtail .mob-header{background:rgba(13,16,22,.94);border-bottom-color:rgba(232,86,42,.45)}
 .redtail .mob-link[aria-current="page"],.redtail .mob-link:hover{color:var(--fox2)}
@@ -204,7 +211,7 @@ section{padding:4.5rem 0}
       <div class="container hero-grid">
         <div>
           <p class="kicker">Redtail &middot; Law + Blockchain</p>
-          <a class="new-chip" href="/sortV-Product-Page/sortv/"><span>New</span> Meet sortV, our first app &rarr;</a>
+          <a class="new-chip" href="/sortv/"><span>New</span> Meet sortV, our first app &rarr;</a>
           <h1 id="hero-title"><span class="l1">Know the law.</span><span class="l2">Own your keys.</span></h1>
           <p class="lead">A fox is quick, smart, and hard to trap. Redtail teaches you to be the same. Learn your rights, how court works, and how to hold your own Bitcoin. All in plain words.</p>
           <div class="actions">
@@ -255,17 +262,23 @@ section{padding:4.5rem 0}
     <section id="tools" aria-labelledby="tools-title">
       <div class="container">
         <p class="kicker center">Redtail tools</p>
-        <h2 class="center" id="tools-title">Fox-made tools for your computer</h2>
+        <h2 class="center" id="tools-title">Fox-made tools and guides</h2>
         <article class="tool">
-          <img src="/sortV-Product-Page/sortv/sortV-icon-256.png" alt="sortV app icon" width="256" height="256" loading="lazy">
+          <img src="/sortv/sortV-icon-256.png" alt="sortV app icon" width="256" height="256" loading="lazy">
           <div>
             <span class="tag">New &middot; For Windows 10 and 11</span>
             <h3>sortV</h3>
             <p class="motto">Your Downloads folder, sorted in one click.</p>
             <p>sortV puts every file in its place: Docs, Pictures, Media, Apps, and Zips. Nothing is ever deleted, and Undo puts it all back.</p>
             <p class="price-line"><strong>$5</strong> one time. Yours to keep.</p>
-            <a class="btn btn-fox" href="/sortV-Product-Page/sortv/">See sortV</a>
+            <a class="btn btn-fox" href="/sortv/">See sortV</a>
           </div>
+        </article>
+        <article class="guide-card">
+          <span class="tag">Free guide</span>
+          <h3>Own Your Installs</h3>
+          <p>Your phone, your call. A free guide to installing apps from indie developers you trust, and locking your phone back down after.</p>
+          <a href="/own-your-installs/">Read the guide &rarr;</a>
         </article>
       </div>
     </section>
